@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A 3D drawing tool for touch devices · Ángela Burón</title>
+<meta name="description" content="Letting estate agents with no architecture training draw detailed floor plans on a tablet, on site.">
+<meta name="theme-color" content="#10111f">
+<meta property="og:title" content="A 3D drawing tool for touch devices · Ángela Burón">
+<meta property="og:description" content="Letting estate agents with no architecture training draw detailed floor plans on a tablet, on site.">
+<meta property="og:type" content="website">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="../assets/fonts/nunito-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/css/main.css">
+<script>document.documentElement.classList.add("js")</script>
+<script src="../assets/js/main.js" defer></script>
+</head>
+<body style="--accent: var(--pink)">
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="logo" href="../index.html">Ángela Burón<span class="visually-hidden"> · home</span></a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+      <span class="nav-toggle__icon" aria-hidden="true"><span></span></span>Menu
+    </button>
+    <nav id="site-nav" class="site-nav" aria-label="Main">
+      <ul role="list"><li><a href="../work.html" aria-current="page">Work</a></li><li><a href="../how-i-work.html">How I work</a></li><li><a href="../index.html#beyond">Beyond software</a></li><li><a href="../how-i-work.html#contact">Contact</a></li><li><a class="btn cv-link" href="../assets/cv/angela-buron-cv.pdf" download>Download CV <span aria-hidden="true"><svg class="icon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M8 2.5v11M4 9.5l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a></li></ul>
+    </nav>
+  </div>
+</header>
+<main id="main" tabindex="-1">
+<article>
+<div class="hero"><div class="wrap">
+  <a class="back" href="../work.html"><span aria-hidden="true"><svg class="icon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M13.5 8h-11M6.5 4l-4 4 4 4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span> All work</a>
+  <p class="eyebrow">2017 · Interaction design</p>
+  <h1 class="h1">A 3D drawing tool for touch devices</h1>
+  <p class="lede">Letting estate agents with no architecture training draw detailed floor plans on a tablet, on site.</p>
+  <ul class="tags" role="list"><li>Touch</li><li>3D</li><li>Prototyping</li><li>Remote dev team</li></ul>
+  <div class="gallery gallery--hero">
+<div class="gallery__row">
+<div style="--r:1.707"><img src="../assets/img/3d-plan.webp" alt="Floor plan of a kitchen and lounge being drawn, with a measurements panel for wall height, length and thickness" width="1130" height="662" loading="lazy" decoding="async"></div>
+<div style="--r:1.707"><img src="../assets/img/3d-room.webp" alt="The same room in 3D, with the measurements panel" width="1130" height="662" loading="lazy" decoding="async"></div>
+</div>
+</div>
+  <dl class="meta"><div><dt>Role</dt><dd>UX designer</dd></div><div><dt>Company</dt><dd>Software for UK estate agencies</dd></div><div><dt>When</dt><dd>2017 · London</dd></div><div><dt>Team</dt><dd>A Product Owner; devs 8 h ahead</dd></div></dl>
+</div></div>
+<section class="section section--alt" aria-labelledby="the-context">
+  <div class="wrap split">
+    <h2 class="h2-accent" id="the-context">The context</h2>
+    <div class="body-lg"><p>Houses sell faster with a floor plan, but most estate agents aren’t trained in architecture, so drawing one on site is slow and hard. The company was building a tool to let them draw plans on the same tablets they use for everything else, skipping pen, paper and digitising.</p></div>
+  </div>
+</section>
+<section class="section" aria-labelledby="did">
+  <div class="wrap">
+    <p class="eyebrow">My role</p>
+    <h2 class="h2" id="did">What I did</h2>
+    <ul class="cols cols--3" role="list"><li class="col"><h3>Prototyping &amp; testing</h3><p>Constant iteration, testing every new feature with users.</p></li><li class="col"><h3>Touch UI</h3><p>Designed for touch devices only.</p></li><li class="col"><h3>Remote collaboration</h3><p>Coordinating with a dev team 8 hours ahead.</p></li></ul>
+    <div class="gallery">
+<div class="gallery__row">
+<div style="--r:1.421"><img src="../assets/img/3d-ceiling.webp" alt="A ceiling fan selected in the 3D view, with its height, width and depth controls" width="1226" height="863" loading="lazy" decoding="async"></div>
+<div style="--r:1.198"><img src="../assets/img/3d-stairs.webp" alt="Stairs placed in the floor plan, with sliders for length, width and height" width="1034" height="863" loading="lazy" decoding="async"></div>
+</div>
+</div>
+  </div>
+</section>
+<section class="section section--alt" aria-labelledby="hard">
+  <div class="wrap">
+    <p class="eyebrow">Challenges</p>
+    <h2 class="h2" id="hard">The hard bits</h2>
+    <ul class="cards" role="list"><li class="card"><h3>Gestures nobody names</h3><p>Everyone pinches and taps without thinking. We used the most common gestures, encouraged exploring and kept tips at hand.</p></li><li class="card"><h3>Defining accuracy</h3><p>People sketch first and refine later, and wall thickness confused them. The tool calculated measurements and let them adjust later.</p></li><li class="card"><h3>Thinking in 3D</h3><p>Everything could be edited in 3D too, for people who struggle to picture a plan.</p></li><li class="card"><h3>Complex objects</h3><p>Stairs and furniture: pick from a library or customise. Circles extrude, triangles scale, squares stretch, only where it makes sense.</p></li></ul>
+  </div>
+</section>
+<section class="section" aria-labelledby="learned">
+  <div class="wrap split">
+    <h2 class="h2-accent" id="learned">What I learned</h2>
+    <div class="body-lg"><ol class="learned" role="list"><li>Paper prototypes can get more realistic reactions.</li><li>Consistent interactions make learning fun.</li><li>On touch screens, simplicity is everything.</li></ol></div>
+  </div>
+</section>
+</article>
+<section class="section section--alt section--tight" aria-label="Next project">
+  <div class="wrap next">
+    <div>
+      <p class="eyebrow" style="color:var(--muted)">Next project</p>
+      <a class="next__link" href="../work/soool.html">SOOOL <span class="arrow" aria-hidden="true"><svg class="icon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M2.5 8h11M9.5 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a>
+    </div>
+    <a class="btn cv-link" href="../assets/cv/angela-buron-cv.pdf" download>Download CV <span aria-hidden="true"><svg class="icon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M8 2.5v11M4 9.5l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a>
+  </div>
+</section>
+</main>
+<footer class="site-footer" aria-labelledby="footer-title">
+  <div class="wrap">
+    <h2 id="footer-title">Let’s talk.</h2>
+    <p>Send me an email and I’ll read it. I just don’t enjoy surprise calls.</p>
+    <div class="contact-row"><p class="email" data-email><span class="email__text">angelaburon [at] gmail [dot] com</span><button type="button" hidden>Copy email</button></p><a class="btn cv-link" href="../assets/cv/angela-buron-cv.pdf" download>Download CV <span aria-hidden="true"><svg class="icon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M8 2.5v11M4 9.5l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a></div>
+    <div class="footer-bottom">
+      <p>© 2026 Ángela Burón · I make stuff.</p>
+      <ul role="list">
+        <li><a href="https://github.com/angelaburon" rel="me">GitHub<span class="visually-hidden"> (opens github.com)</span></a></li>
+        <li><a href="https://www.linkedin.com/in/angelaburon/" rel="me">LinkedIn<span class="visually-hidden"> (opens linkedin.com)</span></a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+<div id="status" class="visually-hidden" role="status" aria-live="polite"></div>
+</body>
+</html>
