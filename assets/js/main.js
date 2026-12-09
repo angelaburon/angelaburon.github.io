@@ -102,4 +102,13 @@
       announce(shown + (shown === 1 ? " project" : " projects") + " shown");
     });
   }
+
+  // A square can't take its side from the text beside it in pure CSS, so the head's height sets it.
+  var split = document.querySelector(".hero-split--portrait");
+  var head = split && split.querySelector(".hero-split__head");
+  if (head && "ResizeObserver" in window) {
+    new ResizeObserver(function () {
+      split.style.setProperty("--portrait", head.offsetHeight + "px");
+    }).observe(head);
+  }
 })();
