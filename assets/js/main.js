@@ -17,6 +17,8 @@
     function setOpen(open) {
       toggle.setAttribute("aria-expanded", String(open));
       nav.classList.toggle("is-open", open);
+      var header = toggle.closest(".site-header");
+      if (header) header.classList.toggle("nav-open", open);
     }
     toggle.addEventListener("click", function () {
       setOpen(toggle.getAttribute("aria-expanded") !== "true");
