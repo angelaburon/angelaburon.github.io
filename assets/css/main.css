@@ -444,8 +444,12 @@ a:hover .arrow { transform: translateX(3px); }
 .status { position: absolute; }
 
 /* ---------- Background texture ----------
-   Very faint line pattern on the dark backgrounds only (not cards, blue or pastel blocks).
-   Pick one by adding class="tex-orbits", "tex-shapes" or "tex-grid" to <html>. */
-.tex-orbits body, .tex-orbits .section--alt { background-image: url("../img/texture-orbits.svg"); background-size: 720px; }
-.tex-shapes body, .tex-shapes .section--alt { background-image: url("../img/texture-shapes.svg"); background-size: 560px; }
-.tex-grid body,   .tex-grid .section--alt   { background-image: url("../img/texture-grid.svg");   background-size: 480px; }
+   Very faint line pattern on the dark page background (not on cards, blue or pastel blocks).
+   Turn one on with class="tex-orbits", "tex-shapes" or "tex-grid" on <html>.
+   The lighter sections become a see-through tint so the lines run on without a seam. */
+.tex-orbits body { background-image: url("../img/texture-orbits.svg"); background-size: 720px; }
+.tex-grid body   { background-image: url("../img/texture-grid.svg");   background-size: 480px; }
+.tex-shapes body { background-image: url("../img/texture-shapes.svg"); background-size: 1100px; }
+@media (min-width: 52rem) { .tex-shapes body { background-size: 1400px; } }
+/* rgb(38 39 81 / .5) over --bg gives the same colour as --bg-2 */
+[class*="tex-"] .section--alt { background: rgb(38 39 81 / 0.5); }
