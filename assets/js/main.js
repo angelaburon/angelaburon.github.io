@@ -82,27 +82,6 @@
     });
   });
 
-  /* ---------- Work page filters ---------- */
-  var filters = document.querySelector(".filters");
-  if (filters) {
-    filters.hidden = false;
-    var buttons = filters.querySelectorAll("button");
-    var items = document.querySelectorAll("[data-tags]");
-    filters.addEventListener("click", function (e) {
-      var btn = e.target.closest("button");
-      if (!btn) return;
-      var f = btn.getAttribute("data-filter");
-      buttons.forEach(function (b) { b.setAttribute("aria-pressed", String(b === btn)); });
-      var shown = 0;
-      items.forEach(function (item) {
-        var match = f === "all" || item.getAttribute("data-tags").split(" ").indexOf(f) > -1;
-        item.hidden = !match;
-        if (match) shown++;
-      });
-      announce(shown + (shown === 1 ? " project" : " projects") + " shown");
-    });
-  }
-
   // A square can't take its side from the text beside it in pure CSS, so the head's height sets it.
   var split = document.querySelector(".hero-split--portrait");
   var head = split && split.querySelector(".hero-split__head");
