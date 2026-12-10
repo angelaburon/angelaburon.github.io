@@ -449,7 +449,8 @@ a:hover .arrow { transform: translateX(3px); }
    The lighter sections become a see-through tint so the lines run on without a seam. */
 .tex-orbits body { background-image: url("../img/texture-orbits.svg"); background-size: 720px; }
 .tex-grid body   { background-image: url("../img/texture-grid.svg");   background-size: 480px; }
-.tex-shapes body { background-image: url("../img/texture-shapes.svg"); background-size: 1100px; }
-@media (min-width: 52rem) { .tex-shapes body { background-size: 1400px; } }
+/* Phones: same drawing at about half size, with a thicker line so it stays as fine as on desktop */
+.tex-shapes body { background-image: url("../img/texture-shapes-sm.svg"); background-size: 720px; }
+@media (min-width: 52rem) { .tex-shapes body { background-image: url("../img/texture-shapes.svg"); background-size: 1400px; } }
 /* rgb(38 39 81 / .5) over --bg gives the same colour as --bg-2 */
 [class*="tex-"] .section--alt { background: rgb(38 39 81 / 0.5); }
