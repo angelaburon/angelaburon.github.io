@@ -201,7 +201,7 @@ a:hover .arrow { transform: translateX(3px); }
 @media (min-width: 52rem) { .hero-split { grid-template-columns: 1.4fr 1fr; } }
 .hero-split__media img { width: 100%; border-radius: var(--radius); }
 @media (max-width: 51.99rem) {
-  .hero-split--portrait { grid-template-columns: 1fr var(--portrait, 7.5rem); gap: 1.25rem 1rem; align-items: start; }
+  .hero-split--portrait { grid-template-columns: minmax(0, 1fr) min(var(--portrait, 7.5rem), 36vw); gap: 1.25rem 1rem; align-items: start; }
   .hero-split--portrait > div:first-child { display: contents; }
   .hero-split--portrait .hero-split__head { align-self: center; }
   .hero-split--portrait .lede, .hero-split--portrait .btn-row { grid-column: 1 / -1; }
