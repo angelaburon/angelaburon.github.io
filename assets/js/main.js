@@ -82,6 +82,14 @@
     });
   });
 
+  /* ---------- Looping screen recordings ----------
+     Pause them for people who ask for less motion; tapping toggles play. */
+  var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  document.querySelectorAll(".gallery__video").forEach(function (v) {
+    if (reduce) { v.removeAttribute("autoplay"); v.pause(); }
+    v.addEventListener("click", function () { if (v.paused) v.play(); else v.pause(); });
+  });
+
   // A square can't take its side from the text beside it in pure CSS, so the head's height sets it.
   var split = document.querySelector(".hero-split--portrait");
   var head = split && split.querySelector(".hero-split__head");
