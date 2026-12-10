@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="1400" viewBox="0 0 1400 1400" fill="none" stroke="#fbf2e9" stroke-opacity="0.07" stroke-width="1.5" stroke-linejoin="round">
+  <!-- Huge outlined circles, a triangle and a square; they wrap across tile edges so the pattern repeats seamlessly -->
+  <circle cx="260" cy="330" r="420"/>
+  <circle cx="260" cy="1730" r="420"/>
+  <circle cx="1660" cy="330" r="420"/>
+  <circle cx="1660" cy="1730" r="420"/>
+  <polygon points="109,712 -561,1315 -748,434"/>
+  <polygon points="1509,712 839,1315 652,434"/>
+  <polygon points="751,-100 230,121 9,-400 530,-621"/>
+  <polygon points="751,1300 230,1521 9,1000 530,779"/>
+  <polygon points="2151,-100 1630,121 1409,-400 1930,-621"/>
+  <polygon points="2151,1300 1630,1521 1409,1000 1930,779"/>
+  <circle cx="1180" cy="180" r="200"/>
+  <circle cx="1180" cy="1580" r="200"/>
+</svg>
