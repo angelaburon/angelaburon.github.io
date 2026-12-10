@@ -293,16 +293,19 @@ a:hover .arrow { transform: translateX(3px); }
 }
 .project__media img { max-height: 100%; width: auto; border-radius: 4px; box-shadow: 0 10px 30px rgb(16 17 31 / .18); }
 .project__meta { font-size: 0.7rem; font-weight: 800; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); margin-bottom: 0.5rem; }
-.project h3 { font-size: clamp(1.2rem, 1.05rem + 0.6vw, 1.5rem); font-weight: 700; margin-bottom: 0.5rem; }
-.project h3 a { text-decoration: none; }
-.project h3 a::after { content: ""; position: absolute; inset: 0; border-radius: var(--radius); }
-.project h3 a:focus-visible { outline: none; }
+.project :is(h2, h3) { font-size: clamp(1.2rem, 1.05rem + 0.6vw, 1.5rem); font-weight: 700; margin-bottom: 0.5rem; }
+.project :is(h2, h3) a { text-decoration: none; }
+.project :is(h2, h3) a::after { content: ""; position: absolute; inset: 0; border-radius: var(--radius); }
+.project :is(h2, h3) a:focus-visible { outline: none; }
 .project:has(a:focus-visible) { outline: 2px solid var(--focus); outline-offset: 8px; border-radius: 14px; }
 .project__media { transition: transform .2s ease; }
 .project:hover .project__media { transform: translateY(-3px); }
 .project:active .project__media { transform: scale(0.99); }
-.project:hover h3 a { text-decoration: underline; text-underline-offset: 0.2em; text-decoration-thickness: 2px; }
+.project:hover :is(h2, h3) a { text-decoration: underline; text-underline-offset: 0.2em; text-decoration-thickness: 2px; }
 .project p { color: var(--muted); font-size: 0.95rem; }
+/* Wide card for the latest project: full row, wider picture */
+.project--wide { grid-column: 1 / -1; }
+@media (min-width: 46rem) { .project--wide .project__media { aspect-ratio: 2 / 1; padding: 5% 10%; } }
 .project__more { display: inline-block; margin-top: 0.75rem; font-weight: 700; font-size: 0.9rem; }
 
 .section-head { display: flex; align-items: flex-end; justify-content: space-between; gap: 1rem; flex-wrap: wrap; margin-bottom: clamp(1.5rem, 3vw, 2.5rem); }
@@ -310,32 +313,7 @@ a:hover .arrow { transform: translateX(3px); }
 .section-head a { font-weight: 700; font-size: 0.95rem; text-decoration: none; padding-block: 0.5rem; }
 .section-head a:hover { text-decoration: underline; text-underline-offset: 0.25em; }
 
-/* ---------- Feature (blue) ---------- */
-.feature { background: var(--blue); border-radius: var(--radius); padding: clamp(1.5rem, 5vw, 4rem); display: grid; gap: clamp(2rem, 4vw, 2.5rem); align-items: center; position: relative; }
-@media (min-width: 52rem) { .feature { grid-template-columns: 1.3fr 1fr; } .feature--media-first { grid-template-columns: 1.1fr 1fr; } }
-.feature .eyebrow { color: var(--yellow); }
-.feature__title { font-size: clamp(2.5rem, 1.6rem + 4.4vw, 5.5rem); font-weight: 900; line-height: 1; letter-spacing: -0.01em; }
-.feature p { margin-top: 1rem; font-size: clamp(1rem, 0.95rem + 0.3vw, 1.1rem); max-width: 32rem; }
-.feature__media { display: flex; justify-content: center; }
-.feature__media img { border-radius: 14px; }
-.feature__media--phone img { max-width: 260px; width: 62%; }
-.feature__media--wide img { width: 100%; border-radius: var(--radius); }
 
-/* Whole card is the link (work page) */
-.feature--link .feature__title a { text-decoration: none; }
-.feature--link .feature__title a::after { content: ""; position: absolute; inset: 0; border-radius: var(--radius); }
-.feature--link .feature__title a:focus-visible { outline: none; }
-.feature--link:has(a:focus-visible) { outline: 2px solid var(--focus); outline-offset: 6px; }
-.feature--link { transition: transform .2s ease, background-color .2s ease; }
-.feature--link:hover { background: #1010d0; transform: translateY(-3px); }
-.feature--link:active { transform: scale(0.995); }
-.feature__more {
-  display: inline-flex; align-items: center; gap: 0.5rem; margin-top: 1.5rem;
-  color: var(--yellow); font-weight: 800; font-size: 1rem;
-  text-decoration: underline; text-underline-offset: 0.3em; text-decoration-thickness: 2px;
-}
-.feature--link:hover .feature__more .arrow { transform: translateX(3px); }
-.feature--link:hover .feature__title a { text-decoration: underline; text-underline-offset: 0.12em; text-decoration-thickness: 4px; }
 
 /* ---------- Beyond (home/work) ---------- */
 .beyond-grid { display: grid; gap: 3rem 2rem; }
