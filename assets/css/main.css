@@ -320,6 +320,9 @@ a:hover .arrow { transform: translateX(3px); }
 .beyond-grid { display: grid; gap: 3rem 2rem; }
 @media (min-width: 46rem) { .beyond-grid:not(.beyond-grid--3) { grid-template-columns: repeat(2, 1fr); } }
 @media (min-width: 52rem) { .beyond-grid--3 { grid-template-columns: 1fr 1fr 1fr; } }
+@media (min-width: 46rem) { .beyond-grid.beyond-grid--things { grid-template-columns: repeat(3, 1fr); } }
+@media (min-width: 40rem) { .beyond-grid--4 { grid-template-columns: repeat(2, 1fr); } .beyond-grid--4 > :first-child { grid-column: 1 / -1; } }
+@media (min-width: 64rem) { .beyond-grid--4 { grid-template-columns: repeat(3, 1fr); } }
 .thing { position: relative; }
 .thing img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: var(--radius); margin-bottom: 1.1rem; }
 .thing h3 { font-size: clamp(1.2rem, 1.05rem + 0.8vw, 1.9rem); font-weight: 700; margin-bottom: 0.5rem; }
@@ -330,6 +333,15 @@ a:hover .arrow { transform: translateX(3px); }
 .thing:active img { transform: scale(0.99); }
 .thing:hover h3 a { text-decoration: underline; text-underline-offset: 0.2em; }
 .thing p { color: var(--muted); font-size: 0.95rem; }
+
+/* ---------- Sketchnotes (masonry-style columns) ---------- */
+.sketches { columns: 1; column-gap: 1.25rem; }
+@media (min-width: 40rem) { .sketches { columns: 2; } }
+@media (min-width: 64rem) { .sketches { columns: 3; } }
+.sketch { break-inside: avoid; margin-bottom: 1.75rem; }
+.sketch img { width: 100%; border-radius: var(--radius); background: #fff; }
+.sketch figcaption { margin-top: 0.6rem; font-size: 0.9rem; color: var(--muted); }
+.sketch figcaption strong { color: var(--cream); font-weight: 700; }
 
 /* ---------- Skills ---------- */
 .skills { display: grid; gap: 2rem 1.5rem; grid-template-columns: repeat(auto-fit, minmax(min(100%, 10.5rem), 1fr)); }
