@@ -322,11 +322,11 @@ a:hover .arrow { transform: translateX(3px); }
 
 /* ---------- Beyond (home/work) ---------- */
 .beyond-grid { display: grid; gap: 3rem 2rem; }
-@media (min-width: 46rem) { .beyond-grid:not(.beyond-grid--3) { grid-template-columns: repeat(2, 1fr); } }
+@media (min-width: 46rem) { .beyond-grid:not(.beyond-grid--3):not(.beyond-grid--4):not(.beyond-grid--things) { grid-template-columns: repeat(2, 1fr); } }
 @media (min-width: 52rem) { .beyond-grid--3 { grid-template-columns: 1fr 1fr 1fr; } }
 @media (min-width: 46rem) { .beyond-grid.beyond-grid--things { grid-template-columns: repeat(3, 1fr); } }
-@media (min-width: 40rem) { .beyond-grid--4 { grid-template-columns: repeat(2, 1fr); } .beyond-grid--4 > :first-child { grid-column: 1 / -1; } }
-@media (min-width: 64rem) { .beyond-grid--4 { grid-template-columns: repeat(3, 1fr); } }
+/* Work page: intro on its own row, then the three things side by side (same breakpoint as home) */
+@media (min-width: 46rem) { .beyond-grid.beyond-grid--4 { grid-template-columns: repeat(3, 1fr); } .beyond-grid--4 > :first-child { grid-column: 1 / -1; } }
 .thing { position: relative; }
 .thing img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: var(--radius); margin-bottom: 1.1rem; }
 .thing h3 { font-size: clamp(1.2rem, 1.05rem + 0.8vw, 1.9rem); font-weight: 700; margin-bottom: 0.5rem; }
