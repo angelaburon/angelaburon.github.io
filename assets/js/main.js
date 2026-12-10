@@ -88,8 +88,20 @@
      Pause them for people who ask for less motion; tapping toggles play. */
   var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   document.querySelectorAll(".gallery__video").forEach(function (v) {
-    if (reduce) { v.removeAttribute("autoplay"); v.pause(); }
-    v.addEventListener("click", function () { if (v.paused) v.play(); else v.pause(); });
+    // Only download and play the video once it scrolls into view, and pause it when it leaves
+    if (!reduce && "IntersectionObserver" in window) {
+      new IntersectionObserver(function (entries) {
+        entries.forEach(function (en) {
+          if (en.isIntersecting) { var p = v.play(); if (p && p.catch) p.catch(function () {}); }
+          else v.pause();
+        });
+      }, { threshold: 0.25 }).observe(v);
+    }
+    function toggle() { if (v.paused) v.play(); else v.pause(); }
+    v.addEventListener("click", toggle);
+    v.addEventListener("keydown", function (e) {
+      if (e.key === "Enter" || e.key === " ") { e.preventDefault(); toggle(); }
+    });
   });
 
   // A square can't take its side from the text beside it in pure CSS, so the head's height sets it.
