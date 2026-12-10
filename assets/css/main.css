@@ -226,8 +226,9 @@ a:hover .arrow { transform: translateX(3px); }
     overflow-x: auto; scroll-snap-type: x mandatory; overscroll-behavior-x: contain;
     margin-inline: calc(-1 * var(--gutter)); padding: 0 var(--gutter) .75rem; scroll-padding-inline: var(--gutter);
   }
-  .gallery--phones .gallery__row > * { flex: 0 0 auto; width: 60%; scroll-snap-align: start; }
-  .gallery--phones .gallery__row > * img { width: 100%; }
+  /* Same height for every screen, whatever its width */
+  .gallery--phones .gallery__row > * { flex: 0 0 auto; scroll-snap-align: start; }
+  .gallery--phones .gallery__row > * img { height: min(130vw, 520px); width: auto; max-width: none; }
 }
 
 /* ---------- Meta (role/company/when/team) ---------- */
