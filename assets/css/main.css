@@ -282,6 +282,7 @@ a:hover .arrow { transform: translateX(3px); }
 /* ---------- Next project ---------- */
 .next { display: flex; align-items: center; justify-content: space-between; gap: 1.5rem; flex-wrap: wrap; }
 .next__link { font-size: clamp(1.35rem, 1rem + 1.6vw, 2.25rem); font-weight: 700; text-decoration: none; line-height: 1.2; }
+.nowrap { white-space: nowrap; }
 .next__link:hover { text-decoration: underline; text-underline-offset: 0.2em; text-decoration-thickness: 2px; }
 
 /* ---------- Project cards (home / work) ---------- */
