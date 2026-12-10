@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="560" viewBox="0 0 560 560" fill="none" stroke="#fbf2e9" stroke-opacity="0.08" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round">
+  <!-- Scattered shapes: small outlined circles, triangles, squares and crosses, far apart -->
+  <circle cx="70" cy="90" r="14"/>
+  <path d="M330 60 l16 28 h-32 z"/>
+  <rect x="470" y="170" width="22" height="22" transform="rotate(15 481 181)"/>
+  <path d="M190 250 v20 M180 260 h20"/>
+  <path d="M60 400 a26 26 0 0 1 52 0"/>
+  <circle cx="400" cy="380" r="8"/>
+  <path d="M250 470 l14 -24 l14 24"/>
+  <path d="M500 480 v16 M492 488 h16"/>
+</svg>

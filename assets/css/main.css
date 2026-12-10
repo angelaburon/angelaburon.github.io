@@ -442,3 +442,10 @@ a:hover .arrow { transform: translateX(3px); }
 .footer-bottom a:hover { text-decoration: underline; text-underline-offset: 0.25em; }
 
 .status { position: absolute; }
+
+/* ---------- Background texture ----------
+   Very faint line pattern on the dark backgrounds only (not cards, blue or pastel blocks).
+   Pick one by adding class="tex-orbits", "tex-shapes" or "tex-grid" to <html>. */
+.tex-orbits body, .tex-orbits .section--alt { background-image: url("../img/texture-orbits.svg"); background-size: 720px; }
+.tex-shapes body, .tex-shapes .section--alt { background-image: url("../img/texture-shapes.svg"); background-size: 560px; }
+.tex-grid body,   .tex-grid .section--alt   { background-image: url("../img/texture-grid.svg");   background-size: 480px; }
