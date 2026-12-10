@@ -404,8 +404,12 @@ a:hover .arrow { transform: translateX(3px); }
 }
 .email button:hover { background: var(--cream); }
 .contact-row { display: flex; flex-wrap: wrap; gap: 0.75rem; align-items: center; margin-top: 1.5rem; }
+/* Email pill and CV button: same height, same line */
+.contact-row .email { margin-top: 0; padding: 4px 4px 4px 1.25rem; }
+.contact-row .email button { min-height: 44px; }
+.contact-row > .btn { min-height: 52px; padding-inline: 1.5rem; }
 @media (max-width: 26rem) {
-  .email { border-radius: 1.25rem; padding: 0.9rem 1rem; flex-direction: column; align-items: flex-start; width: 100%; }
+  .email, .contact-row .email { border-radius: 1.25rem; padding: 0.9rem 1rem; flex-direction: column; align-items: flex-start; width: 100%; }
 }
 
 .cv-card { background: var(--yellow); color: var(--ink); border-radius: var(--radius); padding: clamp(1.75rem, 4vw, 2.5rem); }
