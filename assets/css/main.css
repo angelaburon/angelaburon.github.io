@@ -155,6 +155,8 @@ main:focus { outline: none; }
   .js .nav-toggle { display: inline-flex; }
   .js .site-nav { display: none; width: 100%; }
   .js .site-nav.is-open { display: block; }
+  /* Solid background behind the open menu, so the background lines don't show through */
+  .site-header.nav-open { background: var(--bg); border-bottom: 1px solid var(--line); }
   .site-nav ul { flex-direction: column; align-items: stretch; gap: 0; padding-top: 0.75rem; }
   .site-nav li { border-top: 1px solid var(--line); }
   .site-nav a { display: block; padding-block: 0.9rem; font-size: 1.15rem; font-weight: 700; }
